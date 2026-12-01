@@ -1,1 +1,353 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#651b32">
+    <title>CyberGuard | Segurança Digital</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">C</span>
+            <span>Cyber<span>Guard</span></span>
+        </a>
+
+        <nav>
+            <a href="#analisador">Analisador</a>
+            <a href="#gerador">Gerador</a>
+            <a href="#matematica">Matemática</a>
+        </nav>
+
+        <div class="class-tag">TURMA 3º B</div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="badge">
+                    <span></span>
+                    SEGURANÇA DIGITAL
+                </div>
+
+                <p class="class-label">PROJETO ESCOLAR | 3º B</p>
+
+                <h1>
+                    Sua senha é
+                    <strong>realmente segura?</strong>
+                </h1>
+
+                <p class="hero-description">
+                    Descubra a força da sua senha utilizando
+                    princípios matemáticos e conceitos de
+                    segurança digital.
+                </p>
+
+                <a href="#analisador" class="hero-button">
+                    Analisar minha senha
+                    <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="hero-shield">
+                <div class="shield">
+                    <div class="shield-inner">
+                        <span>✓</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="analisador" class="section">
+
+            <div class="section-title">
+                <span>01</span>
+                <div>
+                    <h2>Analisador de senha</h2>
+                    <p>Descubra as características de segurança da sua senha.</p>
+                </div>
+            </div>
+
+            <div class="analyzer">
+
+                <div class="input-area">
+
+                    <label for="senha">DIGITE UMA SENHA</label>
+
+                    <div class="password-input">
+
+                        <input
+                            type="password"
+                            id="senha"
+                            placeholder="Digite uma senha..."
+                            autocomplete="off"
+                        >
+
+                        <button id="toggleSenha" type="button"
+                            aria-label="Mostrar senha">
+                            ◉
+                        </button>
+
+                    </div>
+
+                    <div class="strength-container">
+
+                        <div class="strength-header">
+                            <span>Nível de segurança</span>
+                            <strong id="nivel">Aguardando</strong>
+                        </div>
+
+                        <div class="strength-bar">
+                            <div id="strengthBar"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="requirements">
+
+                        <div class="requirement" id="reqLength">
+                            <span>✓</span>
+                            <p>8 ou mais caracteres</p>
+                        </div>
+
+                        <div class="requirement" id="reqUpper">
+                            <span>✓</span>
+                            <p>Letra maiúscula</p>
+                        </div>
+
+                        <div class="requirement" id="reqLower">
+                            <span>✓</span>
+                            <p>Letra minúscula</p>
+                        </div>
+
+                        <div class="requirement" id="reqNumber">
+                            <span>✓</span>
+                            <p>Número</p>
+                        </div>
+
+                        <div class="requirement" id="reqSpecial">
+                            <span>✓</span>
+                            <p>Caractere especial</p>
+                        </div>
+
+                    </div>
+
+                    <p class="privacy-note">
+                        A análise acontece no próprio navegador.
+                        Evite digitar senhas pessoais ou utilizadas em contas reais.
+                    </p>
+
+                </div>
+
+                <div class="security-score">
+
+                    <div class="score-circle">
+                        <div>
+                            <strong id="score">0</strong>
+                            <span>/ 100</span>
+                        </div>
+                    </div>
+
+                    <h3 id="scoreTitle">Comece a análise</h3>
+
+                    <p id="scoreText">
+                        Digite uma senha de exemplo para descobrir
+                        suas características.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="gerador" class="section">
+
+            <div class="section-title">
+                <span>02</span>
+                <div>
+                    <h2>Gerador de senha</h2>
+                    <p>Crie uma senha aleatória com diferentes caracteres.</p>
+                </div>
+            </div>
+
+            <div class="generator">
+
+                <div class="generated-password">
+                    <span id="generatedPassword">
+                        Clique em gerar
+                    </span>
+
+                    <button id="copyButton" type="button"
+                        aria-label="Copiar senha">
+                        ⧉
+                    </button>
+                </div>
+
+                <div class="generator-options">
+
+                    <label for="passwordLength">
+                        Tamanho
+                        <strong id="lengthValue">16</strong>
+                    </label>
+
+                    <input
+                        type="range"
+                        id="passwordLength"
+                        min="8"
+                        max="32"
+                        value="16"
+                    >
+
+                    <button id="generateButton" class="generate"
+                        type="button">
+                        Gerar senha segura
+                    </button>
+
+                    <p id="copyFeedback" class="copy-feedback"
+                        aria-live="polite"></p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="matematica" class="section">
+
+            <div class="section-title">
+                <span>03</span>
+                <div>
+                    <h2>A matemática por trás</h2>
+                    <p>Entenda por que o tamanho da senha importa.</p>
+                </div>
+            </div>
+
+            <div class="math-grid">
+
+                <div class="math-card">
+
+                    <div class="math-icon">∑</div>
+
+                    <h3>Possibilidades</h3>
+
+                    <p>
+                        Uma senha pode possuir milhares ou até trilhões
+                        de combinações possíveis, dependendo dos caracteres.
+                    </p>
+
+                    <div class="formula">
+                        N<sup>L</sup>
+                    </div>
+
+                </div>
+
+                <div class="math-card">
+
+                    <div class="math-icon">∞</div>
+
+                    <h3>Mais caracteres</h3>
+
+                    <p>
+                        Quanto maior a senha, maior pode ser a quantidade
+                        de combinações necessárias para encontrá-la.
+                    </p>
+
+                    <div class="formula">
+                        94<sup>16</sup>
+                    </div>
+
+                </div>
+
+                <div class="math-card">
+
+                    <div class="math-icon">🔐</div>
+
+                    <h3>Mais segurança</h3>
+
+                    <p>
+                        Combinar letras, números e símbolos pode aumentar
+                        o número de possibilidades.
+                    </p>
+
+                    <div class="formula">
+                        ↑ Segurança
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="math-explanation">
+                <h3>O que significa a fórmula?</h3>
+                <p>
+                    N representa a quantidade de caracteres disponíveis
+                    e L representa o comprimento da senha. A fórmula
+                    N elevado a L calcula o total de combinações possíveis
+                    quando cada posição pode utilizar qualquer caractere
+                    desse conjunto.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="tips">
+
+            <div class="tips-icon">!</div>
+
+            <div>
+                <h2>Dica de segurança</h2>
+
+                <p>
+                    Evite informações pessoais, senhas repetidas e
+                    sequências previsíveis. Prefira senhas longas,
+                    únicas e difíceis de adivinhar.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-brand">
+            <div class="logo">
+                <span class="logo-icon">C</span>
+                <span>Cyber<span>Guard</span></span>
+            </div>
+
+            <p>Projeto educacional de Segurança Digital</p>
+        </div>
+
+        <div class="footer-class">
+            <strong>3º B</strong>
+            <span>Turma responsável pelo projeto</span>
+        </div>
+
+        <p class="footer-copy">
+            Desenvolvido com HTML, CSS e JavaScript
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
